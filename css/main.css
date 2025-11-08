@@ -1,0 +1,79 @@
+* {
+
+    background-color: black;
+    background-repeat: no-repeat;
+}
+@font-face{
+    font-family: "BebasNeue";
+    src: url('../fonts/BebasNeue-Regular.ttf');
+}
+
+body{
+    font-family: "BebasNeue";
+}
+  
+main {
+
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: auto;
+    
+    box-shadow:  0 0 500px 0px  rgb(255, 255, 255);
+}
+
+h1{
+    width: 100%;
+    text-align: center;
+
+}
+
+.photo{
+    
+
+    width: 200px;
+    height: 800px;
+    position: relative;
+
+    background-size: cover;
+    background-position: 50%;
+
+}
+
+.photo1 {
+    background-image: url('../images/b\ nbm.webp')
+}
+.photo2 {
+    background-image: url('../images/bhcdgnh.webp')
+}
+.photo3 {
+    background-image: url('../images/dfvgbnm.webp ')
+}
+.photo4 {
+    background-image: url('../images/gyhcj.webp')
+}
+
+.photo5 {
+    background-image: url('../images/hmg.webp')
+}
+
+.photo6 {
+    background-image: url('../images/ihijin+.webp')
+}
+
+.photo7 {
+    background-image: url('../images/jn.webp')
+}
+
+.photo8 {
+    background-image: url('../images/jnk.png')
+}
+
+.photo9 {
+    background-image: url('../images/lpvl mm b.webp')
+}
+
+.photo10 {
+    background-image: url('../images/ksd.webp')
+}
